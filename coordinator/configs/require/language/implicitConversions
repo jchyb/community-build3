@@ -4,6 +4,7 @@
 # added to (not replacing) the -language features the project sets itself.
 beangle/doc
 bilal-fazlani/swiftbar4s
+fastscala/fastscala
 givesocialmovement/moonlight
 kelvindev15/pps-22-prolog-as-scaladsl
 kubuszok/arch4s
